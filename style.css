@@ -1,0 +1,47 @@
+.kitchen {
+    background-color: aliceblue;
+    padding: 10px;
+    border: 2px solid rgb(255, 0, 13);
+}
+
+.kitchen__item {
+    margin-top: 10px;
+    background-color: aquamarine;
+    font-weight: bold;
+}
+
+.kitchen__item--text {
+    text-decoration: underline;
+}
+
+.bedroom {
+    background-color: antiquewhite;
+    padding: 10px;
+    border: 2px solid rgb(50, 50, 206);
+}
+
+.bedroom__item {
+    margin-top: 10px;
+    background-color: bisque;
+    font-weight: lighter;
+}
+
+.bedroom__item--style {
+    font-style: italic;
+}
+
+.livingroom {
+    background-color: rgb(207, 129, 123);
+    padding: 10px;
+    border: 2px solid rgb(9, 255, 0);
+}
+
+.livingroom__item {
+    margin-top: 10px;
+    background-color: rgb(227, 255, 127);
+    font-weight: bolder;
+}
+
+.livingroom__item--size {
+    font-size: 20px;
+}
