@@ -1,47 +1,66 @@
+h1 {
+    font-size: 50px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    font-style: italic;
+}
+
+/*estilo general para la sección kitchen*/
 .kitchen {
     background-color: aliceblue;
     padding: 10px;
     border: 2px solid rgb(255, 0, 13);
 }
 
-.kitchen__item {
+/*estilo comparitdo para los elementos cubiertos y sarten dentro de kitchen*/
+.kitchen__cubiertos, .kitchen__sarten{
     margin-top: 10px;
     background-color: aquamarine;
     font-weight: bold;
 }
 
-.kitchen__item--text {
+/*estilo especifico para el texto de la estufa*/
+.kitchen__estufa--text {
     text-decoration: underline;
 }
 
+/*estilo general para la sección bedroom*/
 .bedroom {
     background-color: antiquewhite;
     padding: 10px;
     border: 2px solid rgb(50, 50, 206);
 }
 
-.bedroom__item {
+/*estilo comparitdo para los elementos cama y mesa-noche dentro de bedroom*/
+.bedroom__cama, .bedroom__mesa-noche {
     margin-top: 10px;
     background-color: bisque;
     font-weight: lighter;
 }
 
-.bedroom__item--style {
+/*estilo especifico para el closet*/
+.bedroom__closet--style {
     font-style: italic;
 }
 
+/*estilo general para la sección livingroom*/
 .livingroom {
     background-color: rgb(207, 129, 123);
     padding: 10px;
     border: 2px solid rgb(9, 255, 0);
 }
 
-.livingroom__item {
+/*estilo comparitdo para los elementos comedor y televisor dentro de bedroom*/
+.livingroom__comedor, .livingroom__televisor {
     margin-top: 10px;
     background-color: rgb(227, 255, 127);
     font-weight: bolder;
 }
 
-.livingroom__item--size {
+/*estilo especifico para el mueble*/
+.livingroom__muebles--size {
     font-size: 20px;
 }
